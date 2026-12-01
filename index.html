@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>World Explorer | Country & Weather</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <nav class="navbar">
+        <div class="nav-container">
+            <a href="#home" class="logo">World<span>Explorer</span></a>
+            <div class="nav-links">
+                <a href="#home">Home</a>
+                <a href="#explore">Explore</a>
+                <a href="#about">About</a>
+            </div>
+        </div>
+    </nav>
+
+    <header class="hero" id="home">
+        <div class="hero-content">
+            <p class="eyebrow">DISCOVER OUR WORLD</p>
+            <h1>Explore countries.<br><span>Discover the weather.</span></h1>
+            <p class="hero-text">Search for any country to explore its flag, population, capital, region, currency and more. You can also check the current weather in its capital city.</p>
+            <a href="#explore" class="primary-link">Start Exploring <span>→</span></a>
+        </div>
+        <div class="hero-decoration">
+            <div class="globe">🌍</div>
+            <div class="floating-card card-one">✈️ Travel the world</div>
+            <div class="floating-card card-two">☀️ Live weather</div>
+        </div>
+    </header>
+
+    <main>
+        <section class="search-section" id="explore">
+            <div class="section-heading">
+                <p class="eyebrow">COUNTRY DIRECTORY</p>
+                <h2>Find a country</h2>
+                <p>Enter a country name and click the search button.</p>
+            </div>
+
+            <div class="search-box">
+                <input type="text" id="countryInput" placeholder="Example: Bangladesh, Japan, Canada..." autocomplete="off">
+                <button onclick="searchCountry()">Search <span>⌕</span></button>
+            </div>
+            <p class="search-hint">Try searching: Bangladesh, Japan, France, Australia or Brazil</p>
+            <div id="message" class="message"></div>
+            <div id="countryContainer" class="country-grid"></div>
+        </section>
+
+        <section class="about-section" id="about">
+            <div>
+                <p class="eyebrow">ABOUT THIS PROJECT</p>
+                <h2>One place to explore the world.</h2>
+            </div>
+            <p>World Explorer uses a public country REST API to display country information and Open-Meteo to show current weather in the capital city. Search for a country and click More Details to see its live weather.</p>
+        </section>
+    </main>
+
+    <footer class="footer">
+        <div class="footer-content">
+            <a href="#home" class="logo">World<span>Explorer</span></a>
+            <p>Explore the world, one country at a time.</p>
+            <p class="copyright">© 2026 World Explorer. Created By Md. Asifuzzaman.</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
